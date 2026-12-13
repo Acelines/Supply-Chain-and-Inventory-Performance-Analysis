@@ -1,0 +1,41 @@
+Supplier_ID,Supplier_Name,Supplier_Region,Lead_Time_Days,Supplier_Rating
+SUP001,Oakridge Supply Co,Asia Pacific,28,4.3
+SUP002,Zenith Supply Co,North America,4,4.8
+SUP003,Ironwood Wholesale,Europe,22,4.5
+SUP004,Dunmore Imports,North America,5,4.7
+SUP005,Oakridge Imports,Europe,22,5.0
+SUP006,Oakridge Logistics,Europe,24,
+SUP007,Quarry Manufacturing,Europe,19,4.3
+SUP008,Zenith Logistics,North America,4,5.0
+SUP009,Northgate Imports,,20,4.3
+SUP010,Redwood Manufacturing,,29,3.8
+SUP011,Cobalt Distributors,Asia Pacific,21,4.1
+SUP012,Apex Imports,Europe,21,4.4
+SUP013,Pinnacle Trading Ltd,Asia Pacific,30,4.1
+SUP014,Falcon Manufacturing,Europe,16,5.0
+SUP015,Quarry Industries,North America,5,5.0
+SUP016,Dunmore Logistics,North America,4,4.8
+SUP017,Vantage Industries,North America,10,4.7
+SUP018,Summit Industries,Europe,26,4.2
+SUP019,Granite Industries,Asia Pacific,32,4.1
+SUP020,Granite Manufacturing,Asia Pacific,26,4.1
+SUP021,Brightway Manufacturing,Asia Pacific,40,3.9
+SUP022,Granite Imports,Asia Pacific,45,3.1
+SUP023,Keystone Logistics,Asia Pacific,26,4.2
+SUP024,Harbor Logistics,Europe,14,4.7
+SUP025,Tidewater Logistics,North America,7,4.6
+SUP026,Pinnacle Distributors,Asia Pacific,29,4.3
+SUP027,Juniper Manufacturing,Asia Pacific,36,4.2
+SUP028,Harbor Imports,Asia Pacific,41,3.8
+SUP029,Redwood Logistics,North America,5,5.0
+SUP030,Meridian Distributors,Europe,18,4.5
+SUP031,Tidewater Manufacturing,Asia Pacific,26,
+SUP032,Pinnacle Logistics,Latin America,20,4.6
+SUP033,Redwood Distributors,North America,6,5.0
+SUP034,Cobalt Logistics,Asia Pacific,26,4.0
+SUP035,Westbrook Industries,,32,4.2
+SUP036,Vantage Distributors,Asia Pacific,32,4.4
+SUP037,Dunmore Industries,Asia Pacific,43,3.3
+SUP038,Northgate Supply Co,Asia Pacific,43,3.8
+SUP039,Dunmore Manufacturing,Europe,17,4.4
+SUP040,Lakeshore Distributors,North America,4,5.0

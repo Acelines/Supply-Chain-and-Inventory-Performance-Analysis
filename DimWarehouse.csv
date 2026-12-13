@@ -1,0 +1,9 @@
+Warehouse_ID,Warehouse_Name,Region,Warehouse_Type,Capacity
+WH01,Newark Distribution Center,Northeast,Distribution Center,14500
+WH02,Atlanta Regional Hub,Southeast,Regional Hub,13000
+WH03,Chicago Fulfillment Center,Midwest,Fulfillment Center,16500
+WH04,Dallas Distribution Center,Southwest,Distribution Center,13500
+WH05,Los Angeles Fulfillment Center,West,Fulfillment Center,13000
+WH06,Columbus Cross-Dock,,Cross-Dock,5500
+WH07,Phoenix Regional Hub,Southwest,regional  hub ,9000
+WH08,Seattle Distribution Center,West,Distribution Center,12000
