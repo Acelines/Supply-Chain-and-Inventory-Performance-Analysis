@@ -84,28 +84,6 @@ Suppliers with lead times of **4–12 days** were associated with 90.8% customer
 
 These figures compare customer delivery and inventory outcomes for products linked to each supplier. They do not measure suppliers' actual inbound on-time delivery, as supplier delivery dates are not available.
 
-## Additional Business Insights
-
-### Stockouts and Cancellations
-
-Order records associated with stockout weeks had a cancellation rate of 40.4%, compared with 1.5% in other weeks. Although these weeks accounted for only 9.1% of order lines, they represented 73.5% of all recorded cancellations.
-
-The cancelled order value associated with these weeks was approximately **$685,327**.
-
-This is a notable pattern, but it does not establish that stockouts caused the cancellations. The data does not include cancellation reasons.
-
-### Seasonal Delivery Pressure
-
-November and December had both lower on-time delivery rates and longer delivery times. Average delivery duration increased to 6.24 days in November and 6.08 days in December, compared with approximately 5.10–5.26 days in the other months.
-
-This makes seasonal preparation important, particularly when planning stock levels and fulfilment capacity ahead of the final months of the year.
-
-### Cross-Region Fulfilment
-
-Approximately 61% of delivered orders were fulfilled outside the customer's region. These orders had an on-time delivery rate of 80.9% and an average delivery time of 6.01 days. Same-region fulfilment recorded 89.6% on-time delivery and an average of 4.42 days.
-
-The difference suggests that where inventory is held, and how far it must travel to reach customers, are worth considering when reviewing fulfilment performance.
-
 ## Recommendations
 
 1. **Prepare for peak season earlier.** Review demand and replenishment plans ahead of November and December, particularly for Electronics and Home & Kitchen.
