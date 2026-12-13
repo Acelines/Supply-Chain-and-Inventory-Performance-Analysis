@@ -188,12 +188,12 @@ Returned orders are included in revenue and COGS calculations. The available dat
 
 ### Executive Overview
 
-![Executive Overview](<Dashboard screenshots/Executive Overview.png>)
+![Executive Overview](<Dashboard Screenshots/Executive Overview.PNG>)
 
 ### Inventory & Product Performance
 
-![Inventory & Product Performance](<Dashboard screenshots/Inventory and Product Performance.png>)
+![Inventory & Product Performance](<Dashboard Screenshots/Inventory and Product Performance.PNG>)
 
 ### Supplier & Warehouse Performance
 
-![Supplier & Warehouse Performance](<Dashboard screenshots/Supplier and Warehouse Performance.png>)
+![Supplier & Warehouse Performance](<Dashboard Screenshots/Supplier and Warehouse Performance.PNG>)
